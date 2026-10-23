@@ -6,9 +6,9 @@
 I'm **Victoria Pugach** - a Software Engineering student at HSE University with a strong background in Applied Mathematics. I love building innovative applications and solving complex problems through code.
 
 🎓 **Currently pursuing:** Master of Science in Software Engineering @ HSE University  <br>
-💼 **Professional Roles:** Frontend/Fullstack Developer  <br>
+💼 **Professional Roles:** Fullstack Developer at https://arenamb.ru/ <br>
 👨‍🏫 **Teaching:** Programming Instructor & Course Creator (Roblox, Godot, Python) for hundreds of students annually <br>
-🎯 **Interests:** Frontend Development, Full-Stack Engineering and Educational Technology  <br>
+🎯 **Interests:** Full-Stack Engineering and Educational Technology  <br>
 🏆 **Achievements:** Ranked #1 in Bachelor's program (GPA 8.6/10) & Top 2 in Master's program<br>
 
 ## Things I code with
